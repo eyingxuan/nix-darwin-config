@@ -36,6 +36,12 @@
             go-grip
           ];
 
+          environment.interactiveShellInit = ''
+            if [ -n "$REX_BIN_DIR" ]; then
+              export PATH="$REX_BIN_DIR:$PATH"
+            fi
+          '';
+
           homebrew = {
             enable = true;
             enableZshIntegration = true;
@@ -93,7 +99,6 @@
               "spotify"
               "istat-menus@6"
               "whatsapp"
-              "exo"
             ];
           };
 
