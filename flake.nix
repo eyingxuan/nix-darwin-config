@@ -42,6 +42,8 @@
             fi
           '';
 
+          environment.systemPath = [ "/opt/homebrew/bin" ];
+
           homebrew = {
             enable = true;
             enableZshIntegration = true;
@@ -80,6 +82,7 @@
               "iperf3"
               "fio"
               "git-town"
+              "deepanshumishraa/tap/leaf"
             ];
 
             casks = [
