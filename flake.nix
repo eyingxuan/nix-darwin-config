@@ -118,7 +118,7 @@
               "/System/Applications/System Settings.app"
               "/System/Applications/Music.app"
               "/Applications/kitty.app"
-              "/Applications/Rex Beta.app"
+              "/Applications/Rex.app"
             ];
 
             persistent-others = [
