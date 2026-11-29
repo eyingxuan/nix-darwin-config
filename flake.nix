@@ -277,6 +277,7 @@
             "appcleaner"
             "freefilesync"
             "monitorcontrol"
+            "ltx-desktop"
           ];
         };
       };
