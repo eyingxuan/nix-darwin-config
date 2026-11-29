@@ -54,16 +54,12 @@
     # shouldn't belong in home manager
     git = {
       enable = true;
-      signing.key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILahCDtkc84c6FuYxWBCE05O3stfRJIbm0yFh6ZlWIjq";
       ignores = [ ".DS_Store" ];
       settings = {
         user = {
           name = "Ying Xuan Eng";
           email = "engyingxuan@gmail.com";
         };
-        gpg.format = "ssh";
-        gpg.ssh.program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign";
-        commit.gpgsign = true;
       };
     };
 

@@ -77,6 +77,7 @@
             ];
 
             brews = [
+              "codex-acp"
               "withgraphite/tap/graphite"
               "pi-coding-agent"
               "iperf3"
